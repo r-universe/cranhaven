@@ -307,11 +307,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ss3sim
 	subdir = ss3sim
-[submodule "stxplore"]
-	path = stxplore
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/stxplore
-	subdir = stxplore
 [submodule "textrecipes"]
 	path = textrecipes
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
