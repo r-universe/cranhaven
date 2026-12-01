@@ -277,6 +277,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/klsh
 	subdir = klsh
+[submodule "libipldr"]
+	path = libipldr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/libipldr
+	subdir = libipldr
 [submodule "metabodecon"]
 	path = metabodecon
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
