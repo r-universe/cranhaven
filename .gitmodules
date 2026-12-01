@@ -27,6 +27,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CIMEHR
 	subdir = CIMEHR
+[submodule "CMShiny"]
+	path = CMShiny
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/CMShiny
+	subdir = CMShiny
 [submodule "CancerGram"]
 	path = CancerGram
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -37,11 +42,21 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CoDaLoMic
 	subdir = CoDaLoMic
+[submodule "CohortPlat"]
+	path = CohortPlat
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/CohortPlat
+	subdir = CohortPlat
 [submodule "CopernicusMarine"]
 	path = CopernicusMarine
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CopernicusMarine
 	subdir = CopernicusMarine
+[submodule "DiSCos"]
+	path = DiSCos
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/DiSCos
+	subdir = DiSCos
 [submodule "Epoch"]
 	path = Epoch
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -62,11 +77,26 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/GiniDecompLY
 	subdir = GiniDecompLY
+[submodule "HDcpDetect"]
+	path = HDcpDetect
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/HDcpDetect
+	subdir = HDcpDetect
+[submodule "ITNr"]
+	path = ITNr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ITNr
+	subdir = ITNr
 [submodule "KernelICA"]
 	path = KernelICA
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/KernelICA
 	subdir = KernelICA
+[submodule "MLCOPULA"]
+	path = MLCOPULA
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/MLCOPULA
+	subdir = MLCOPULA
 [submodule "MXM"]
 	path = MXM
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -77,6 +107,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ManifoldOptim
 	subdir = ManifoldOptim
+[submodule "MultiPhen"]
+	path = MultiPhen
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/MultiPhen
+	subdir = MultiPhen
 [submodule "OPSR"]
 	path = OPSR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -92,6 +127,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/PGRdup
 	subdir = PGRdup
+[submodule "RPMM"]
+	path = RPMM
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/RPMM
+	subdir = RPMM
 [submodule "RationalExp"]
 	path = RationalExp
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -122,6 +162,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/TensorClustering
 	subdir = TensorClustering
+[submodule "ViralEntropR"]
+	path = ViralEntropR
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ViralEntropR
+	subdir = ViralEntropR
 [submodule "adea"]
 	path = adea
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -147,6 +192,26 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/blink
 	subdir = blink
+[submodule "catfun"]
+	path = catfun
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/catfun
+	subdir = catfun
+[submodule "cats"]
+	path = cats
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/cats
+	subdir = cats
+[submodule "centiserve"]
+	path = centiserve
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/centiserve
+	subdir = centiserve
+[submodule "cft"]
+	path = cft
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/cft
+	subdir = cft
 [submodule "cthist"]
 	path = cthist
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -157,11 +222,31 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/diffpriv
 	subdir = diffpriv
+[submodule "dml"]
+	path = dml
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/dml
+	subdir = dml
+[submodule "epitools"]
+	path = epitools
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/epitools
+	subdir = epitools
+[submodule "evmix"]
+	path = evmix
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/evmix
+	subdir = evmix
 [submodule "fdq"]
 	path = fdq
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/fdq
 	subdir = fdq
+[submodule "flexCWM"]
+	path = flexCWM
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/flexCWM
+	subdir = flexCWM
 [submodule "geostan"]
 	path = geostan
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -197,6 +282,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/metabodecon
 	subdir = metabodecon
+[submodule "mldr"]
+	path = mldr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/mldr
+	subdir = mldr
+[submodule "mldr.resampling"]
+	path = mldr.resampling
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/mldr.resampling
+	subdir = mldr.resampling
 [submodule "mltools"]
 	path = mltools
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -222,6 +317,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/nevada
 	subdir = nevada
+[submodule "ohsome"]
+	path = ohsome
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ohsome
+	subdir = ohsome
 [submodule "osDesign"]
 	path = osDesign
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -247,6 +347,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ptm
 	subdir = ptm
+[submodule "pye"]
+	path = pye
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/pye
+	subdir = pye
 [submodule "qrfactor"]
 	path = qrfactor
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -282,6 +387,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rladybugdb
 	subdir = rladybugdb
+[submodule "rplec"]
+	path = rplec
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/rplec
+	subdir = rplec
 [submodule "saeHB.ZIB"]
 	path = saeHB.ZIB
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -312,11 +422,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/textrecipes
 	subdir = textrecipes
-[submodule "usportsR"]
-	path = usportsR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/usportsR
-	subdir = usportsR
 [submodule "uuidx"]
 	path = uuidx
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -327,3 +432,8 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/velociraptr
 	subdir = velociraptr
+[submodule "xergm.common"]
+	path = xergm.common
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/xergm.common
+	subdir = xergm.common
