@@ -72,11 +72,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/GeoRange
 	subdir = GeoRange
-[submodule "GiniDecompLY"]
-	path = GiniDecompLY
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/GiniDecompLY
-	subdir = GiniDecompLY
 [submodule "HDcpDetect"]
 	path = HDcpDetect
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -167,6 +162,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ViralEntropR
 	subdir = ViralEntropR
+[submodule "YPPE"]
+	path = YPPE
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/YPPE
+	subdir = YPPE
 [submodule "adea"]
 	path = adea
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -177,11 +177,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/baggr
 	subdir = baggr
-[submodule "banffIT"]
-	path = banffIT
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/banffIT
-	subdir = banffIT
 [submodule "biogram"]
 	path = biogram
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -422,6 +417,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ss3sim
 	subdir = ss3sim
+[submodule "stacr"]
+	path = stacr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/stacr
+	subdir = stacr
 [submodule "textrecipes"]
 	path = textrecipes
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
