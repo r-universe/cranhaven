@@ -57,11 +57,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/DiSCos
 	subdir = DiSCos
-[submodule "Epoch"]
-	path = Epoch
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/Epoch
-	subdir = Epoch
 [submodule "Fgmutils"]
 	path = Fgmutils
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -207,11 +202,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/cft
 	subdir = cft
-[submodule "cthist"]
-	path = cthist
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/cthist
-	subdir = cthist
 [submodule "diffpriv"]
 	path = diffpriv
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -427,6 +417,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/textrecipes
 	subdir = textrecipes
+[submodule "trackdown"]
+	path = trackdown
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/trackdown
+	subdir = trackdown
+[submodule "trajeR"]
+	path = trajeR
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/trajeR
+	subdir = trajeR
 [submodule "uuidx"]
 	path = uuidx
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
