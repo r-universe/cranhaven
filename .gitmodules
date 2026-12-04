@@ -47,11 +47,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CohortPlat
 	subdir = CohortPlat
-[submodule "CopernicusMarine"]
-	path = CopernicusMarine
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/CopernicusMarine
-	subdir = CopernicusMarine
 [submodule "DiSCos"]
 	path = DiSCos
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -262,11 +257,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/klsh
 	subdir = klsh
-[submodule "libipldr"]
-	path = libipldr
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/libipldr
-	subdir = libipldr
 [submodule "metabodecon"]
 	path = metabodecon
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
