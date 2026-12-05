@@ -137,16 +137,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/SlideCNA
 	subdir = SlideCNA
-[submodule "TRES"]
-	path = TRES
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/TRES
-	subdir = TRES
-[submodule "TensorClustering"]
-	path = TensorClustering
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/TensorClustering
-	subdir = TensorClustering
 [submodule "ViralEntropR"]
 	path = ViralEntropR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -387,11 +377,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/sgapi
 	subdir = sgapi
-[submodule "spinebil"]
-	path = spinebil
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/spinebil
-	subdir = spinebil
 [submodule "ss3sim"]
 	path = ss3sim
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -417,6 +402,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/trajeR
 	subdir = trajeR
+[submodule "tsintermittent"]
+	path = tsintermittent
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/tsintermittent
+	subdir = tsintermittent
 [submodule "uuidx"]
 	path = uuidx
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
