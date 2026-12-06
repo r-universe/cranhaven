@@ -152,11 +152,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/adea
 	subdir = adea
-[submodule "baggr"]
-	path = baggr
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/baggr
-	subdir = baggr
 [submodule "biogram"]
 	path = biogram
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -217,11 +212,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/flexCWM
 	subdir = flexCWM
-[submodule "geostan"]
-	path = geostan
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/geostan
-	subdir = geostan
 [submodule "heterogeneouspeereffects"]
 	path = heterogeneouspeereffects
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
