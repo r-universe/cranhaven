@@ -352,6 +352,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rplec
 	subdir = rplec
+[submodule "rvisual"]
+	path = rvisual
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/rvisual
+	subdir = rvisual
 [submodule "saeHB.ZIB"]
 	path = saeHB.ZIB
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
