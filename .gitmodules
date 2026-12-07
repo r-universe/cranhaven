@@ -262,11 +262,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/mmequiv
 	subdir = mmequiv
-[submodule "mplot"]
-	path = mplot
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/mplot
-	subdir = mplot
 [submodule "nadir"]
 	path = nadir
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
