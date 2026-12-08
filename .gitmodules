@@ -12,11 +12,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/BioTrajectory
 	subdir = BioTrajectory
-[submodule "CIMEHR"]
-	path = CIMEHR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/CIMEHR
-	subdir = CIMEHR
 [submodule "CMShiny"]
 	path = CMShiny
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -67,6 +62,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ManifoldOptim
 	subdir = ManifoldOptim
+[submodule "MetabolicSurv"]
+	path = MetabolicSurv
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/MetabolicSurv
+	subdir = MetabolicSurv
 [submodule "MultiPhen"]
 	path = MultiPhen
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -102,6 +102,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/SlideCNA
 	subdir = SlideCNA
+[submodule "SmoothPLS"]
+	path = SmoothPLS
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/SmoothPLS
+	subdir = SmoothPLS
+[submodule "SurfaceMesh"]
+	path = SurfaceMesh
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/SurfaceMesh
+	subdir = SurfaceMesh
 [submodule "ViralEntropR"]
 	path = ViralEntropR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -117,6 +127,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/adea
 	subdir = adea
+[submodule "bayclumpr"]
+	path = bayclumpr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/bayclumpr
+	subdir = bayclumpr
+[submodule "carts"]
+	path = carts
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/carts
+	subdir = carts
 [submodule "catfun"]
 	path = catfun
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -127,6 +147,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/cats
 	subdir = cats
+[submodule "causalWins"]
+	path = causalWins
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/causalWins
+	subdir = causalWins
 [submodule "centiserve"]
 	path = centiserve
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -157,11 +182,26 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/flexCWM
 	subdir = flexCWM
+[submodule "funModeling"]
+	path = funModeling
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/funModeling
+	subdir = funModeling
+[submodule "genBaRcode"]
+	path = genBaRcode
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/genBaRcode
+	subdir = genBaRcode
 [submodule "heterogeneouspeereffects"]
 	path = heterogeneouspeereffects
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
+[submodule "httkexamples"]
+	path = httkexamples
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/httkexamples
+	subdir = httkexamples
 [submodule "ibmAcousticR"]
 	path = ibmAcousticR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -212,6 +252,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/nevada
 	subdir = nevada
+[submodule "nycOpenData"]
+	path = nycOpenData
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/nycOpenData
+	subdir = nycOpenData
 [submodule "ohsome"]
 	path = ohsome
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -222,6 +267,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/partR2
 	subdir = partR2
+[submodule "plumberDeploy"]
+	path = plumberDeploy
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/plumberDeploy
+	subdir = plumberDeploy
 [submodule "processpredictR"]
 	path = processpredictR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -302,6 +352,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ss3sim
 	subdir = ss3sim
+[submodule "sspm"]
+	path = sspm
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/sspm
+	subdir = sspm
 [submodule "stacr"]
 	path = stacr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -312,6 +367,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/textrecipes
 	subdir = textrecipes
+[submodule "thriftr"]
+	path = thriftr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/thriftr
+	subdir = thriftr
 [submodule "trackdown"]
 	path = trackdown
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
