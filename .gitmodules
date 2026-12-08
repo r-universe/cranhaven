@@ -2,16 +2,6 @@
 	path = .registry
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = HEAD
-[submodule "AmpGram"]
-	path = AmpGram
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/AmpGram
-	subdir = AmpGram
-[submodule "AmyloGram"]
-	path = AmyloGram
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/AmyloGram
-	subdir = AmyloGram
 [submodule "BRETIGEA"]
 	path = BRETIGEA
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -32,11 +22,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CMShiny
 	subdir = CMShiny
-[submodule "CancerGram"]
-	path = CancerGram
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/CancerGram
-	subdir = CancerGram
 [submodule "CoDaLoMic"]
 	path = CoDaLoMic
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -52,11 +37,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/DiSCos
 	subdir = DiSCos
-[submodule "Fgmutils"]
-	path = Fgmutils
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/Fgmutils
-	subdir = Fgmutils
 [submodule "GeoRange"]
 	path = GeoRange
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -82,11 +62,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/MLCOPULA
 	subdir = MLCOPULA
-[submodule "MXM"]
-	path = MXM
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/MXM
-	subdir = MXM
 [submodule "ManifoldOptim"]
 	path = ManifoldOptim
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -117,16 +92,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/RPMM
 	subdir = RPMM
-[submodule "RationalExp"]
-	path = RationalExp
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/RationalExp
-	subdir = RationalExp
-[submodule "RegCombin"]
-	path = RegCombin
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/RegCombin
-	subdir = RegCombin
 [submodule "SimtablR"]
 	path = SimtablR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -152,16 +117,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/adea
 	subdir = adea
-[submodule "biogram"]
-	path = biogram
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/biogram
-	subdir = biogram
-[submodule "blink"]
-	path = blink
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/blink
-	subdir = blink
 [submodule "catfun"]
 	path = catfun
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -182,11 +137,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/cft
 	subdir = cft
-[submodule "diffpriv"]
-	path = diffpriv
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/diffpriv
-	subdir = diffpriv
 [submodule "dml"]
 	path = dml
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -202,11 +152,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/evmix
 	subdir = evmix
-[submodule "fdq"]
-	path = fdq
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/fdq
-	subdir = fdq
 [submodule "flexCWM"]
 	path = flexCWM
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -232,11 +177,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/inferference
 	subdir = inferference
-[submodule "klsh"]
-	path = klsh
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/klsh
-	subdir = klsh
 [submodule "metabodecon"]
 	path = metabodecon
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -277,11 +217,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ohsome
 	subdir = ohsome
-[submodule "osDesign"]
-	path = osDesign
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/osDesign
-	subdir = osDesign
 [submodule "partR2"]
 	path = partR2
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -307,11 +242,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/pye
 	subdir = pye
-[submodule "qrfactor"]
-	path = qrfactor
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/qrfactor
-	subdir = qrfactor
 [submodule "rMIDAS"]
 	path = rMIDAS
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
