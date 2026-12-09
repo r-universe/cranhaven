@@ -47,11 +47,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ITNr
 	subdir = ITNr
-[submodule "KernelICA"]
-	path = KernelICA
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/KernelICA
-	subdir = KernelICA
 [submodule "MLCOPULA"]
 	path = MLCOPULA
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -252,11 +247,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/nevada
 	subdir = nevada
-[submodule "nycOpenData"]
-	path = nycOpenData
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/nycOpenData
-	subdir = nycOpenData
 [submodule "ohsome"]
 	path = ohsome
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
