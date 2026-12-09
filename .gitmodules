@@ -32,6 +32,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/DiSCos
 	subdir = DiSCos
+[submodule "FAIRmaterials"]
+	path = FAIRmaterials
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/FAIRmaterials
+	subdir = FAIRmaterials
 [submodule "GeoRange"]
 	path = GeoRange
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -252,6 +257,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ohsome
 	subdir = ohsome
+[submodule "pamflow"]
+	path = pamflow
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/pamflow
+	subdir = pamflow
 [submodule "partR2"]
 	path = partR2
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
