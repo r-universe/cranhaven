@@ -362,11 +362,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/stacr
 	subdir = stacr
-[submodule "textrecipes"]
-	path = textrecipes
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/textrecipes
-	subdir = textrecipes
 [submodule "thriftr"]
 	path = thriftr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
