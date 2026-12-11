@@ -122,11 +122,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/YPPE
 	subdir = YPPE
-[submodule "adea"]
-	path = adea
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/adea
-	subdir = adea
 [submodule "bayclumpr"]
 	path = bayclumpr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -317,11 +312,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rim
 	subdir = rim
-[submodule "rladybugdb"]
-	path = rladybugdb
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rladybugdb
-	subdir = rladybugdb
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -347,11 +337,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/sgapi
 	subdir = sgapi
-[submodule "ss3sim"]
-	path = ss3sim
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/ss3sim
-	subdir = ss3sim
 [submodule "sspm"]
 	path = sspm
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
