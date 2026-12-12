@@ -367,11 +367,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/tsintermittent
 	subdir = tsintermittent
-[submodule "uuidx"]
-	path = uuidx
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/uuidx
-	subdir = uuidx
 [submodule "velociraptr"]
 	path = velociraptr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
