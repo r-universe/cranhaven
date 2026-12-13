@@ -187,16 +187,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/genBaRcode
 	subdir = genBaRcode
+[submodule "hbbr"]
+	path = hbbr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/hbbr
+	subdir = hbbr
 [submodule "heterogeneouspeereffects"]
 	path = heterogeneouspeereffects
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
-[submodule "httkexamples"]
-	path = httkexamples
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/httkexamples
-	subdir = httkexamples
 [submodule "ibmAcousticR"]
 	path = ibmAcousticR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -212,11 +212,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/inferference
 	subdir = inferference
-[submodule "metabodecon"]
-	path = metabodecon
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/metabodecon
-	subdir = metabodecon
 [submodule "mldr"]
 	path = mldr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -282,11 +277,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ptm
 	subdir = ptm
-[submodule "pye"]
-	path = pye
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/pye
-	subdir = pye
 [submodule "rMIDAS"]
 	path = rMIDAS
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
