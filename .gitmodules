@@ -37,11 +37,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/FAIRmaterials
 	subdir = FAIRmaterials
-[submodule "GeoRange"]
-	path = GeoRange
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/GeoRange
-	subdir = GeoRange
 [submodule "HDcpDetect"]
 	path = HDcpDetect
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -197,11 +192,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
-[submodule "ibmAcousticR"]
-	path = ibmAcousticR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/ibmAcousticR
-	subdir = ibmAcousticR
 [submodule "iimi"]
 	path = iimi
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -357,11 +347,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/tsintermittent
 	subdir = tsintermittent
-[submodule "velociraptr"]
-	path = velociraptr
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/velociraptr
-	subdir = velociraptr
 [submodule "xergm.common"]
 	path = xergm.common
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
