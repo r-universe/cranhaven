@@ -7,6 +7,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/BRETIGEA
 	subdir = BRETIGEA
+[submodule "BayesPostEst"]
+	path = BayesPostEst
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/BayesPostEst
+	subdir = BayesPostEst
 [submodule "BioTrajectory"]
 	path = BioTrajectory
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -47,16 +52,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ITNr
 	subdir = ITNr
+[submodule "MBNMAdose"]
+	path = MBNMAdose
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/MBNMAdose
+	subdir = MBNMAdose
 [submodule "MLCOPULA"]
 	path = MLCOPULA
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/MLCOPULA
 	subdir = MLCOPULA
-[submodule "ManifoldOptim"]
-	path = ManifoldOptim
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/ManifoldOptim
-	subdir = ManifoldOptim
 [submodule "MetabolicSurv"]
 	path = MetabolicSurv
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -117,6 +122,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/YPPE
 	subdir = YPPE
+[submodule "abn"]
+	path = abn
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/abn
+	subdir = abn
 [submodule "bayclumpr"]
 	path = bayclumpr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -227,6 +237,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/mmequiv
 	subdir = mmequiv
+[submodule "msaeHB"]
+	path = msaeHB
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/msaeHB
+	subdir = msaeHB
 [submodule "nadir"]
 	path = nadir
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -252,6 +267,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/partR2
 	subdir = partR2
+[submodule "pexm"]
+	path = pexm
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/pexm
+	subdir = pexm
+[submodule "phenoCDM"]
+	path = phenoCDM
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/phenoCDM
+	subdir = phenoCDM
 [submodule "plumberDeploy"]
 	path = plumberDeploy
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -317,11 +342,21 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/saqgetr
 	subdir = saqgetr
+[submodule "serodynamics"]
+	path = serodynamics
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/serodynamics
+	subdir = serodynamics
 [submodule "sgapi"]
 	path = sgapi
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/sgapi
 	subdir = sgapi
+[submodule "sparsesurv"]
+	path = sparsesurv
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/sparsesurv
+	subdir = sparsesurv
 [submodule "sspm"]
 	path = sspm
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
