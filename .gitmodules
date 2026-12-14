@@ -172,6 +172,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/flexCWM
 	subdir = flexCWM
+[submodule "ftfy"]
+	path = ftfy
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ftfy
+	subdir = ftfy
 [submodule "funModeling"]
 	path = funModeling
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
