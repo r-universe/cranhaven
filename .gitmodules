@@ -77,11 +77,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/OPSR
 	subdir = OPSR
-[submodule "PAMpal"]
-	path = PAMpal
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/PAMpal
-	subdir = PAMpal
 [submodule "PGRdup"]
 	path = PGRdup
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -317,11 +312,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rgeomstats
 	subdir = rgeomstats
-[submodule "rim"]
-	path = rim
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rim
-	subdir = rim
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
