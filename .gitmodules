@@ -92,11 +92,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/SimtablR
 	subdir = SimtablR
-[submodule "SlideCNA"]
-	path = SlideCNA
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/SlideCNA
-	subdir = SlideCNA
 [submodule "SmoothPLS"]
 	path = SmoothPLS
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -202,11 +197,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
-[submodule "iimi"]
-	path = iimi
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/iimi
-	subdir = iimi
 [submodule "inferference"]
 	path = inferference
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -222,11 +212,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/mldr.resampling
 	subdir = mldr.resampling
-[submodule "mltools"]
-	path = mltools
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/mltools
-	subdir = mltools
 [submodule "mmequiv"]
 	path = mmequiv
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -277,11 +262,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/plumberDeploy
 	subdir = plumberDeploy
-[submodule "processpredictR"]
-	path = processpredictR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/processpredictR
-	subdir = processpredictR
 [submodule "psborrow"]
 	path = psborrow
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -292,11 +272,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ptm
 	subdir = ptm
-[submodule "rMIDAS"]
-	path = rMIDAS
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rMIDAS
-	subdir = rMIDAS
 [submodule "rSDR"]
 	path = rSDR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
