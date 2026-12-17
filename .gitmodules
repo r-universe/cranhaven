@@ -312,11 +312,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/serodynamics
 	subdir = serodynamics
-[submodule "sgapi"]
-	path = sgapi
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/sgapi
-	subdir = sgapi
 [submodule "sparsesurv"]
 	path = sparsesurv
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
