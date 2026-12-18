@@ -17,6 +17,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/BioTrajectory
 	subdir = BioTrajectory
+[submodule "BivRec"]
+	path = BivRec
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/BivRec
+	subdir = BivRec
 [submodule "CMShiny"]
 	path = CMShiny
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -352,3 +357,13 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/xergm.common
 	subdir = xergm.common
+[submodule "zoltr"]
+	path = zoltr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/zoltr
+	subdir = zoltr
+[submodule "ztype"]
+	path = ztype
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ztype
+	subdir = ztype
