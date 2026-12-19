@@ -202,11 +202,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
-[submodule "inferference"]
-	path = inferference
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/inferference
-	subdir = inferference
 [submodule "mldr"]
 	path = mldr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -227,11 +222,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/msaeHB
 	subdir = msaeHB
-[submodule "nadir"]
-	path = nadir
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/nadir
-	subdir = nadir
 [submodule "nevada"]
 	path = nevada
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -247,11 +237,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/pamflow
 	subdir = pamflow
-[submodule "partR2"]
-	path = partR2
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/partR2
-	subdir = partR2
 [submodule "pexm"]
 	path = pexm
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -272,11 +257,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/psborrow
 	subdir = psborrow
-[submodule "ptm"]
-	path = ptm
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/ptm
-	subdir = ptm
 [submodule "rSDR"]
 	path = rSDR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
