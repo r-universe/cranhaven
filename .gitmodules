@@ -227,11 +227,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/msaeHB
 	subdir = msaeHB
-[submodule "nevada"]
-	path = nevada
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/nevada
-	subdir = nevada
 [submodule "ohsome"]
 	path = ohsome
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -272,11 +267,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rcDEA
 	subdir = rcDEA
-[submodule "rgeomstats"]
-	path = rgeomstats
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rgeomstats
-	subdir = rgeomstats
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
