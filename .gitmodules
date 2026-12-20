@@ -62,11 +62,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/MBNMAdose
 	subdir = MBNMAdose
-[submodule "MLCOPULA"]
-	path = MLCOPULA
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/MLCOPULA
-	subdir = MLCOPULA
 [submodule "MetabolicSurv"]
 	path = MetabolicSurv
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
