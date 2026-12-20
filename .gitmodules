@@ -92,6 +92,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/RPMM
 	subdir = RPMM
+[submodule "Rraven"]
+	path = Rraven
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/Rraven
+	subdir = Rraven
 [submodule "SimtablR"]
 	path = SimtablR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -122,6 +127,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/abn
 	subdir = abn
+[submodule "baRulho"]
+	path = baRulho
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/baRulho
+	subdir = baRulho
 [submodule "bayclumpr"]
 	path = bayclumpr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -162,6 +172,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/dml
 	subdir = dml
+[submodule "dynaSpec"]
+	path = dynaSpec
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/dynaSpec
+	subdir = dynaSpec
 [submodule "epitools"]
 	path = epitools
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -227,6 +242,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/ohsome
 	subdir = ohsome
+[submodule "ohun"]
+	path = ohun
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ohun
+	subdir = ohun
 [submodule "pamflow"]
 	path = pamflow
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -317,6 +337,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/tsintermittent
 	subdir = tsintermittent
+[submodule "warbleR"]
+	path = warbleR
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/warbleR
+	subdir = warbleR
 [submodule "xergm.common"]
 	path = xergm.common
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
