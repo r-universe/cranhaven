@@ -202,11 +202,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/heterogeneouspeereffects
 	subdir = heterogeneouspeereffects
-[submodule "lavacreg"]
-	path = lavacreg
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/lavacreg
-	subdir = lavacreg
 [submodule "mldr"]
 	path = mldr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -282,11 +277,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/saeHB.ZIB
 	subdir = saeHB.ZIB
-[submodule "saqgetr"]
-	path = saqgetr
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/saqgetr
-	subdir = saqgetr
 [submodule "serodynamics"]
 	path = serodynamics
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
