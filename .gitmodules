@@ -162,6 +162,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/cft
 	subdir = cft
+[submodule "datadogr"]
+	path = datadogr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/datadogr
+	subdir = datadogr
 [submodule "dml"]
 	path = dml
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
