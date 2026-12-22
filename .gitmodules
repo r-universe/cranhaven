@@ -77,11 +77,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/OPSR
 	subdir = OPSR
-[submodule "PGRdup"]
-	path = PGRdup
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/PGRdup
-	subdir = PGRdup
 [submodule "RPMM"]
 	path = RPMM
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -227,11 +222,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/mldr.resampling
 	subdir = mldr.resampling
-[submodule "mmequiv"]
-	path = mmequiv
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/mmequiv
-	subdir = mmequiv
 [submodule "msaeHB"]
 	path = msaeHB
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -277,11 +267,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rSDR
 	subdir = rSDR
-[submodule "rcDEA"]
-	path = rcDEA
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rcDEA
-	subdir = rcDEA
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
