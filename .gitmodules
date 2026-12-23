@@ -182,6 +182,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/evmix
 	subdir = evmix
+[submodule "faersquarterlydata"]
+	path = faersquarterlydata
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/faersquarterlydata
+	subdir = faersquarterlydata
 [submodule "flexCWM"]
 	path = flexCWM
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
