@@ -212,11 +212,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/hbbr
 	subdir = hbbr
-[submodule "heterogeneouspeereffects"]
-	path = heterogeneouspeereffects
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/heterogeneouspeereffects
-	subdir = heterogeneouspeereffects
 [submodule "mldr"]
 	path = mldr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
