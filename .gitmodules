@@ -207,6 +207,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/genBaRcode
 	subdir = genBaRcode
+[submodule "hal9001"]
+	path = hal9001
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/hal9001
+	subdir = hal9001
+[submodule "haldensify"]
+	path = haldensify
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/haldensify
+	subdir = haldensify
 [submodule "hbbr"]
 	path = hbbr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -302,6 +312,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/stacr
 	subdir = stacr
+[submodule "survML"]
+	path = survML
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/survML
+	subdir = survML
 [submodule "thriftr"]
 	path = thriftr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -322,6 +337,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/tsintermittent
 	subdir = tsintermittent
+[submodule "txshift"]
+	path = txshift
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/txshift
+	subdir = txshift
+[submodule "vaccine"]
+	path = vaccine
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/vaccine
+	subdir = vaccine
 [submodule "warbleR"]
 	path = warbleR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
