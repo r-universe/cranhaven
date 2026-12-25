@@ -12,11 +12,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/BayesPostEst
 	subdir = BayesPostEst
-[submodule "BioTrajectory"]
-	path = BioTrajectory
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/BioTrajectory
-	subdir = BioTrajectory
 [submodule "BivRec"]
 	path = BivRec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
