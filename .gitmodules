@@ -2,11 +2,6 @@
 	path = .registry
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = HEAD
-[submodule "BRETIGEA"]
-	path = BRETIGEA
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/BRETIGEA
-	subdir = BRETIGEA
 [submodule "BayesPostEst"]
 	path = BayesPostEst
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -67,11 +62,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/MultiPhen
 	subdir = MultiPhen
-[submodule "OPSR"]
-	path = OPSR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/OPSR
-	subdir = OPSR
 [submodule "RPMM"]
 	path = RPMM
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -82,11 +72,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/Rraven
 	subdir = Rraven
-[submodule "SimtablR"]
-	path = SimtablR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/SimtablR
-	subdir = SimtablR
 [submodule "SmoothPLS"]
 	path = SmoothPLS
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -267,11 +252,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/psborrow
 	subdir = psborrow
-[submodule "rSDR"]
-	path = rSDR
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/rSDR
-	subdir = rSDR
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
