@@ -17,11 +17,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CMShiny
 	subdir = CMShiny
-[submodule "CoDaLoMic"]
-	path = CoDaLoMic
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/CoDaLoMic
-	subdir = CoDaLoMic
 [submodule "CohortPlat"]
 	path = CohortPlat
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -247,11 +242,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/plumberDeploy
 	subdir = plumberDeploy
-[submodule "psborrow"]
-	path = psborrow
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/psborrow
-	subdir = psborrow
 [submodule "rplec"]
 	path = rplec
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -262,11 +252,6 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rvisual
 	subdir = rvisual
-[submodule "saeHB.ZIB"]
-	path = saeHB.ZIB
-	url = https://github.com/cranhaven/cranhaven.r-universe.dev
-	branch = package/saeHB.ZIB
-	subdir = saeHB.ZIB
 [submodule "serodynamics"]
 	path = serodynamics
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
