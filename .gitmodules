@@ -7,6 +7,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/BayesPostEst
 	subdir = BayesPostEst
+[submodule "BivRec"]
+	path = BivRec
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/BivRec
+	subdir = BivRec
 [submodule "CMShiny"]
 	path = CMShiny
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -72,6 +77,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/SmoothPLS
 	subdir = SmoothPLS
+[submodule "SurfaceMesh"]
+	path = SurfaceMesh
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/SurfaceMesh
+	subdir = SurfaceMesh
 [submodule "ViralEntropR"]
 	path = ViralEntropR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -87,6 +97,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/abn
 	subdir = abn
+[submodule "baRulho"]
+	path = baRulho
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/baRulho
+	subdir = baRulho
 [submodule "bayclumpr"]
 	path = bayclumpr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -167,6 +182,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/funModeling
 	subdir = funModeling
+[submodule "genBaRcode"]
+	path = genBaRcode
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/genBaRcode
+	subdir = genBaRcode
 [submodule "hal9001"]
 	path = hal9001
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -177,6 +197,16 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/haldensify
 	subdir = haldensify
+[submodule "hbbr"]
+	path = hbbr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/hbbr
+	subdir = hbbr
+[submodule "mldr"]
+	path = mldr
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/mldr
+	subdir = mldr
 [submodule "mldr.resampling"]
 	path = mldr.resampling
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -207,6 +237,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/pexm
 	subdir = pexm
+[submodule "phenoCDM"]
+	path = phenoCDM
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/phenoCDM
+	subdir = phenoCDM
 [submodule "plumberDeploy"]
 	path = plumberDeploy
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -262,18 +297,38 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/trajeR
 	subdir = trajeR
+[submodule "tsintermittent"]
+	path = tsintermittent
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/tsintermittent
+	subdir = tsintermittent
 [submodule "txshift"]
 	path = txshift
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/txshift
 	subdir = txshift
+[submodule "vaccine"]
+	path = vaccine
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/vaccine
+	subdir = vaccine
 [submodule "warbleR"]
 	path = warbleR
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/warbleR
 	subdir = warbleR
+[submodule "xergm.common"]
+	path = xergm.common
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/xergm.common
+	subdir = xergm.common
 [submodule "zoltr"]
 	path = zoltr
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/zoltr
 	subdir = zoltr
+[submodule "ztype"]
+	path = ztype
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ztype
+	subdir = ztype
