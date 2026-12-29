@@ -72,6 +72,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/Rraven
 	subdir = Rraven
+[submodule "SLOS"]
+	path = SLOS
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/SLOS
+	subdir = SLOS
 [submodule "SmoothPLS"]
 	path = SmoothPLS
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -152,6 +157,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/dynaSpec
 	subdir = dynaSpec
+[submodule "ems"]
+	path = ems
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ems
+	subdir = ems
 [submodule "epitools"]
 	path = epitools
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
@@ -257,6 +267,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/rvisual
 	subdir = rvisual
+[submodule "scriptName"]
+	path = scriptName
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/scriptName
+	subdir = scriptName
 [submodule "serodynamics"]
 	path = serodynamics
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
