@@ -22,6 +22,11 @@
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
 	branch = package/CohortPlat
 	subdir = CohortPlat
+[submodule "ConnectednessApproach"]
+	path = ConnectednessApproach
+	url = https://github.com/cranhaven/cranhaven.r-universe.dev
+	branch = package/ConnectednessApproach
+	subdir = ConnectednessApproach
 [submodule "DiSCos"]
 	path = DiSCos
 	url = https://github.com/cranhaven/cranhaven.r-universe.dev
